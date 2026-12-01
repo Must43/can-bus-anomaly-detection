@@ -1,0 +1,80 @@
+{
+  "DoS": {
+    "test_frames": 160000,
+    "attack_share_in_test": 0.1799,
+    "rule_based": {
+      "accuracy": 0.9996,
+      "precision": 0.9977,
+      "recall": 1.0,
+      "f1": 0.9989,
+      "false_positive_rate": 0.0005,
+      "false_positives": 65
+    },
+    "isolation_forest": {
+      "accuracy": 0.9251,
+      "precision": 0.7317,
+      "recall": 0.9215,
+      "f1": 0.8157,
+      "false_positive_rate": 0.07413,
+      "false_positives": 9727
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "false_positives": 0
+    },
+    "rf_top_features": {
+      "can_id": 0.2211,
+      "id_known": 0.1818,
+      "id_rate": 0.1275,
+      "log_rate_ratio": 0.118,
+      "payload_entropy": 0.1082
+    }
+  },
+  "Fuzzy": {
+    "test_frames": 160000,
+    "attack_share_in_test": 0.1765,
+    "rule_based": {
+      "accuracy": 0.9975,
+      "precision": 0.9956,
+      "recall": 0.9902,
+      "f1": 0.9929,
+      "false_positive_rate": 0.00095,
+      "false_positives": 125
+    },
+    "isolation_forest": {
+      "accuracy": 0.8798,
+      "precision": 0.6567,
+      "recall": 0.669,
+      "f1": 0.6628,
+      "false_positive_rate": 0.07497,
+      "false_positives": 9878
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "precision": 0.9999,
+      "recall": 0.9998,
+      "f1": 0.9999,
+      "false_positive_rate": 2e-05,
+      "false_positives": 2
+    },
+    "rf_top_features": {
+      "id_known": 0.2001,
+      "id_rate": 0.1497,
+      "log_period_ratio": 0.1423,
+      "log_rate_ratio": 0.1393,
+      "log_dt_same_id": 0.1147
+    }
+  },
+  "rf_trained_on_DoS_tested_on_Fuzzy": {
+    "accuracy": 0.8236,
+    "precision": 1.0,
+    "recall": 0.0009,
+    "f1": 0.0018,
+    "false_positive_rate": 0.0,
+    "false_positives": 0
+  }
+}
